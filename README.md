@@ -206,7 +206,7 @@ During inference, the prediction script automatically:
 
 Change your Git username for leaderboard display:
 ```bash
-git config user.name "YourGitHubName"
+git config user.name "wandiyajames-arch"
 ```
 
 ---
